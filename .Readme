@@ -1,0 +1,10 @@
+Step 1 - create a the app
+step2 : build the conatiner 
+step 3 : run the contianer - 
+step 4 : push the image to the ecr in the aws 
+step 5 : go the ecs and create the cluste 
+step 6 : create a task defination by the ecr image 
+step 7 : go the cluster and clik it and create th service and verify it by check running
+step 8 : veriy it by the public ip of the -> cluster -> enter -> tasks -> networking -> public ip
+stpe 9 : create a Application LB and the target groups and updte it into the -> cluster
+step 10 :   
